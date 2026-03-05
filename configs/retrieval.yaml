@@ -1,0 +1,8 @@
+chunk:
+  size: 600
+  overlap: 120
+search:
+  vector_k: 8
+  keyword_k: 8
+  final_k: 5
+  rrf_k: 60

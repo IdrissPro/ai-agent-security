@@ -1,0 +1,5 @@
+app_name: governed-finance-copilot
+env: local
+log_level: INFO
+abstain_confidence_threshold: 0.42
+max_tool_calls: 3

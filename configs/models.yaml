@@ -1,0 +1,8 @@
+llm:
+  provider: openai_compatible
+  model: gpt-4o-mini
+embeddings:
+  provider: openai_compatible
+  model: text-embedding-3-small
+reranker:
+  provider: none

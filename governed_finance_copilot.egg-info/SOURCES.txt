@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+./src/__init__.py
+governed_finance_copilot.egg-info/PKG-INFO
+governed_finance_copilot.egg-info/SOURCES.txt
+governed_finance_copilot.egg-info/dependency_links.txt
+governed_finance_copilot.egg-info/requires.txt
+governed_finance_copilot.egg-info/top_level.txt
+src/__init__.py

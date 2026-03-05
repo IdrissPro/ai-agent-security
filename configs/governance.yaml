@@ -1,0 +1,14 @@
+roles:
+  service_agent:
+    tools: [policy_lookup, fee_interest_calculator, sql_read_tool, customer_profile_lookup, case_note_tool]
+  senior_agent:
+    tools: [policy_lookup, fee_interest_calculator, sql_read_tool, customer_profile_lookup, case_note_tool, action_simulator]
+  compliance_analyst:
+    tools: [policy_lookup, sql_read_tool, customer_profile_lookup]
+  supervisor:
+    tools: [policy_lookup, fee_interest_calculator, sql_read_tool, customer_profile_lookup, case_note_tool, action_simulator]
+  platform_admin:
+    tools: ["*"]
+risk_rules:
+  high_keywords: [wire, transfer, freeze_account, close_account, payout, override]
+  pii_fields: [email, phone, account_number, ssn]
